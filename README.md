@@ -18,6 +18,7 @@ py -3 -m venv .venv
 
 Open <http://127.0.0.1:8000>.
 
-## Example run
 
-![Gradio showing a prompt and a generated function](screenshot.png)
+![Example run, part 1](<./Screenshot (1).png>)
+
+![Example run, part 2](<./Screenshot (2).png>)
